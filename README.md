@@ -6,10 +6,10 @@ Electronics & Telecommunication Engineering undergraduate at Dr. D. Y. Patil Ins
 
 I enjoy building practical software systems, AI-powered applications and scalable backend solutions. I love exploring how technology works under the hood and turning ideas into working products.
 
--  Currently building AI-powered applications and backend systems.
--  Exploring AI Engineering, System Design and Cloud Technologies.
--  Interested in Full-Stack Development, Backend Engineering and Software Development.
--  Passionate about solving real-world problems through engineering.
+- Currently building AI-powered applications and backend systems.
+- Exploring AI Engineering, System Design and Cloud Technologies.
+- Interested in Full-Stack Development, Backend Engineering and Software Development.
+- Passionate about solving real-world problems through engineering.
 - 📍 Pune, India
 
 ---
@@ -52,12 +52,16 @@ I enjoy building practical software systems, AI-powered applications and scalabl
 | LLM Judge Audit | Framework for evaluating LLM-as-a-Judge reliability | Python, Ollama, Gemini API |
 | PVC Panel CRM | Customer and business management application | JavaScript |
 
-
+---
 
 ### 🤝 Let's Connect
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sejal0324)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pixel-perfect-showcase-6528.lovable.app/)
+I'm always interested in connecting with developers, exploring new technologies and collaborating on meaningful projects.
 
-*Building, learning and engineering one project at a time.* ✨
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sejal0324)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sejal-dharamthok/)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pixel-perfect-showcase-6528.lovable.app/)
+
+*Building, learning and engineering one project at a time.* 🚀
