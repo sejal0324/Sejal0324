@@ -52,15 +52,7 @@ I enjoy building practical software systems, AI-powered applications and scalabl
 | LLM Judge Audit | Framework for evaluating LLM-as-a-Judge reliability | Python, Ollama, Gemini API |
 | PVC Panel CRM | Customer and business management application | JavaScript |
 
----
 
-### 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sejal0324&show_icons=true&theme=transparent&hide_border=true&rank_icon=github)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sejal0324&layout=compact&theme=transparent&hide_border=true)
-
----
 
 ### 🤝 Let's Connect
 
