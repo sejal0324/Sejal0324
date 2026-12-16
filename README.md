@@ -7,11 +7,11 @@ Electronics & Telecommunication Engineering undergraduate at Dr. D. Y. Patil Ins
 
 I enjoy building practical software systems, AI-powered applications, mobile applications and scalable backend solutions. I love exploring how technology works under the hood and turning ideas into working products.
 
-- 🔭 Currently building AI-powered applications and backend systems.
-- 🌱 Exploring AI Engineering, System Design and Cloud Technologies.
-- 💻 Interested in Full-Stack Development, Backend Engineering and Android Development.
-- 📱 Exploring native Android development with Kotlin and cross-platform development with Flutter.
-- 🚀 Passionate about solving real-world problems through engineering.
+-  Currently building AI-powered applications and backend systems.
+-  Exploring AI Engineering, System Design and Cloud Technologies.
+-  Interested in Full-Stack Development, Backend Engineering and Android Development.
+-  Exploring native Android development with Kotlin and cross-platform development with Flutter.
+-  Passionate about solving real-world problems through engineering.
 - 📍 Pune, India
 
 ---
