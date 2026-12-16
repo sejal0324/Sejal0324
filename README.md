@@ -1,7 +1,7 @@
 
 # Hey, I'm Sejal! 👋
 
-### Software Developer | Full-Stack Engineering | AI & Backend Systems
+### Software Developer | Full-Stack Engineering | Android Development | AI & Backend Systems
 
 Electronics & Telecommunication Engineering undergraduate at Dr. D. Y. Patil Institute of Technology, Pune.
 
