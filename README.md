@@ -1,4 +1,3 @@
-
 # Hey, I'm Sejal! 👋
 
 ### Software Developer | Full-Stack Engineering | Android Development | AI & Backend Systems
@@ -68,11 +67,7 @@ I enjoy building practical software systems, AI-powered applications, mobile app
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sejal0324&show_icons=true&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=sejal0324&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sejal0324&layout=compact&theme=tokyonight&hide_border=true)
+![2026 GitHub Commits](https://github-readme-stats.vercel.app/api?username=sejal0324&show=commits&hide=stars,prs,issues,contribs&commits_year=2026&hide_rank=true&theme=tokyonight&hide_border=true&custom_title=My%202026%20Commits)
 
 ---
 
