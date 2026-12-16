@@ -66,7 +66,8 @@ I enjoy building practical software systems, AI-powered applications, mobile app
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=sejal0324&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sejal0324&layout=compact&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sejal0324&layout=compact&langs_count=8&size_weight=0.5&count_weight=0.5&theme=tokyonight&hide_border=true)
 
 ---
 
